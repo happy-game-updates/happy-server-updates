@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="zh-Hant-TW"><head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-hNchRAnhNI95wrMJwT3CkpNv++GHSiVTldM3AKsIdTw='; style-src 'unsafe-inline'; img-src data:; font-src data:; base-uri 'none'; form-action 'none'; object-src 'none'; connect-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-OfYxe80/Tb6+izETawqr/VmFm1qupmS34N6lbwAB5e4='; style-src 'unsafe-inline'; img-src data:; font-src data:; base-uri 'none'; form-action 'none'; object-src 'none'; connect-src 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0c0c10">
 <title>燼月王座｜天堂 3.80C・玩家下載與冒險指南</title>
@@ -255,7 +255,9 @@ footer svg{transform:rotate(-90deg)}
 .repair[open] summary::after{content:"−"}
 .repair summary:hover,.repair[open] summary{color:#ffdfaa}
 .repair>div{padding:0 clamp(18px,4vw,42px) 22px;font-size:15px;line-height:1.8}
-.repair .textlink{margin-top:12px;width:fit-content}
+.download-safety{margin:0 auto 22px;padding:15px 20px;max-width:74ch;background:#211b19;border-left:3px solid #d1a061;color:#f1e4d1;font-size:1rem;line-height:1.75;overflow-wrap:anywhere}
+.download-safety strong{display:block;margin-bottom:2px;color:#ffdaa0}
+.download-safety a,.repair a{color:#ffdaa0;text-decoration:underline;text-underline-offset:4px}
 @media(max-width:900px){nav.open{max-height:calc(100vh - 76px);max-height:calc(100dvh - 76px);overflow-y:auto;overscroll-behavior:contain}nav a:focus-visible{outline-offset:-4px}}
 .panels h3,.panels small,.choose-note,.hint,.info summary,.info code{text-wrap:balance}
 .info p,.starter p,.panels li{text-wrap:pretty}
@@ -298,6 +300,17 @@ nav a{white-space:nowrap}
 }
 @media(max-width:360px){.mail-actions .action{letter-spacing:.04em;font-size:14px}.mail-actions{gap:8px}}
 
+.helper-guide{margin-top:42px;border-block:1px solid var(--border);padding:30px 0 32px;display:grid;grid-template-columns:1fr 2.28fr;column-gap:6%;row-gap:16px}
+.helper-guide h3{margin:0 0 8px;font:700 clamp(22px,2.3vw,30px)/1.4 var(--serif);color:var(--ivory);letter-spacing:.06em}
+.helper-guide p{font-size:1rem;text-wrap:pretty}
+.helper-guide strong{font-weight:600;color:var(--gold)}
+.helper-guide .keys{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:12px 18px;align-items:baseline;margin:0}
+.helper-guide dd{margin:0}
+.helper-guide kbd{display:block;text-align:center;min-width:4.6em;padding:.04em .6em .1em;border:1px solid #9f7952;border-bottom-width:3px;border-radius:6px;background:linear-gradient(#382920,#221b19);color:#ffe1ac;font:600 15px/1.7 system-ui,sans-serif;letter-spacing:.02em}
+.helper-guide .example{grid-column:2;padding-inline-start:16px;border-inline-start:2px solid #b48a56;color:var(--lite);padding-block:2px}
+@media(max-width:760px){.helper-guide{grid-template-columns:minmax(0,1fr);margin-top:26px;padding:24px 0}.helper-guide .example{grid-column:1}.helper-guide .keys{column-gap:14px}.helper-guide h3{font-size:22px}}
+@media(max-width:370px){.helper-guide .keys{grid-template-columns:1fr;gap:6px}.helper-guide dt{justify-self:start}.helper-guide dt~dt{margin-top:8px}}
+.entry-name{white-space:nowrap;color:var(--gold)}
 </style>
 <noscript><style>.menu,.carousel,.professions{display:none} @media(max-width:900px){.head{height:auto;flex-wrap:wrap;padding:12px 0} nav{order:3;display:flex;position:static;flex-wrap:wrap;width:100%;justify-content:center;gap:0;box-shadow:none} nav a{padding:9px 12px;font-size:14px;border:0}}</style></noscript>
 <script type="text/plain" id="licenses">mashanzheng-OFL
@@ -553,26 +566,26 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 </div></div></section>
 <section id="download" class="section"><div class="rail">
 <div class="section-title"><div class="kicker" lang="en">GAME DOWNLOAD</div><h2>下載燼月王座</h2></div>
-<p class="choose-note">第一次玩只要下載完整玩家包。之後開啟「燼月王座.exe」就會自動檢查更新。</p>
+<p class="choose-note">只要下載一個 ZIP。解壓縮後開啟 <span class="entry-name">燼月王座.exe</span>，每次啟動都會自動檢查更新。</p>
+<p class="download-safety" id="download-safety"><strong>下載前提醒</strong>Google 已將小型入口修復包標記為可疑，目前暫停提供。完整包使用同一個啟動程式。若有疑慮，請暫緩安裝。遇到安全警示請停止操作，並<a href="#contact">聯絡管理員</a>。</p>
 <div class="panels">
 <article id="new">
 <div><h3>燼月王座・完整玩家包</h3><p>Windows 10／11　·　約 9.55 GB<br>目前沒有 macOS 版</p>
-<a class="action red" data-file="full" href="https://drive.google.com/file/d/1qzVrSq-8h4obqxQ0W1dzhFJEscDq-Km8/view" target="_blank" rel="noopener noreferrer" aria-describedby="full-hint"><svg aria-hidden="true"><use href="#down"/></svg>下載完整玩家包</a>
-<small id="full-hint">前往 Google 雲端硬碟，按「下載」。</small>
+<a class="action red" data-file="full" href="https://drive.google.com/file/d/1qzVrSq-8h4obqxQ0W1dzhFJEscDq-Km8/view" target="_blank" rel="noopener noreferrer" aria-describedby="download-safety full-hint"><svg aria-hidden="true"><use href="#down"/></svg>下載完整玩家包</a>
+<small id="full-hint">在 Google 雲端硬碟按「下載」即可，無須選擇其他應用程式。</small>
 <button class="copy-site" type="button" hidden><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V3H4v12h1"/></svg><span>複製官網連結</span></button>
 <div class="share-status" role="status"></div>
 </div>
 <ol>
-<li><b>下載並完整解壓縮</b>建議預留 30 GB 空間。在 Windows 對 ZIP 按右鍵，選「全部解壓縮」，解壓到獨立資料夾。</li>
-<li><b>啟動燼月王座</b>在解壓後的主資料夾開啟 <code>燼月王座.exe</code>。等自動更新完成，按「開始遊戲」。選服頁顯示「燼月王座」與「連線正常」後，再按一次「開始遊戲」。</li>
-<li><b>登入並建立角色</b>開始遊戲後，輸入未使用的<a href="#guide">帳號和密碼</a>，按「登入」就能建立帳號。選好職業，再和朋友約個碰面的村莊。</li>
+<li><b>解壓縮完整玩家包</b>在 Windows 對下載好的 ZIP 按右鍵，選「全部解壓縮」。建議預留 30 GB 空間。</li>
+<li><b>點兩下 <code>燼月王座.exe</code></b>等自動更新完成，按「開始遊戲」。看到「燼月王座」顯示連線正常，再按一次「開始遊戲」。</li>
+<li><b>登入遊戲</b>第一次玩，輸入未使用的<a href="#guide">帳號和密碼</a>，按「登入」就能建立帳號。已有帳號請用原本的帳密。</li>
 </ol>
 </article>
 </div>
-<details class="repair"><summary>啟動時沒有自動更新？</summary>
-<div><p id="enable-hint">只有啟動程式缺少自動更新功能時，才需要「燼月王座－自動更新啟用包」。先登出並關閉遊戲，備份遊戲資料夾，再將啟用包完整解壓縮到與 client 資料夾相同的那一層。</p>
-<a class="textlink" data-file="enable" href="https://drive.google.com/file/d/1FI3g8SJVo2eFl7TAJN-SGetv4afIqYGt/view" target="_blank" rel="noopener noreferrer" aria-describedby="enable-hint">下載自動更新啟用包 <svg aria-hidden="true"><use href="#down"/></svg></a></div></details>
-<p class="notice">遇到安全警示時，請先停止安裝並<a href="#contact">聯絡管理員</a>。請保持電腦的安全防護開啟。</p>
+<details class="repair"><summary>看到兩個 EXE 或舊名稱？</summary>
+<div><p>請先保留原資料夾，不要刪除或覆蓋任何檔案。小型修復包暫停提供，請勿從其他網站取得。請將主資料夾的檔名和問題畫面寄給<a href="#contact">管理員</a>，並遮住帳號等個人資料。</p></div></details>
+<p class="notice">請保持電腦的安全防護開啟。管理員不會索取密碼或驗證碼。</p>
 </div></section>
 <section id="guide" class="section guide"><div class="rail"><div class="section-title"><div class="kicker" lang="en">FIRST STEPS</div><h2>新手指南</h2></div>
 <div class="starter">
@@ -581,10 +594,20 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <article><span>02</span><h3>領取補給</h3><p>新帳號的第一隻角色可拿到 10,000 金幣、100 瓶紅水和 20 瓶綠水。王族、騎士與妖精另有 20 份職業加速補給。</p>
 <p>每個帳號僅能領取一次。刪除角色或降級都無法重領。</p></article>
 <article><span>03</span><h3>升級獎勵</h3><p>升到 50 級前，一般升級可領 5,000 金幣。每逢 5 的倍數等級，改領較高的獎勵。5 級領 10,000，10 級領 20,000。</p><p>最後一筆是 50 級的 100,000 金幣。加上起步金，合計最多 755,000 金幣。</p></article>
-</div></div></section>
+</div>
+<section class="helper-guide" id="helper" aria-labelledby="helper-title">
+<div><h3 id="helper-title">遊戲內建輔助</h3><p>角色進入遊戲後，先點一下遊戲畫面，再按快捷鍵。</p></div>
+<dl class="keys">
+<dt><kbd>Home</kbd></dt><dd>開啟或收合「輔助設定」。如果這次還沒開過輔助，第一次按也會啟用它。</dd>
+<dt><kbd>Insert</kbd></dt><dd>暫停或重新啟用輔助。收合設定視窗後，輔助仍會維持原來的狀態。</dd>
+</dl>
+<p class="example"><strong>第一次設定自動喝水</strong>　進入「喝水」，勾選「以百分比判斷上面的數值」。先只啟用一列，選背包裡的治療藥水，數值填 <strong>70</strong>。血量低於 70% 時，輔助就會嘗試使用藥水。</p>
+</section>
+</div></section>
 <div class="info rail section">
 <section id="updates"><div class="kicker" lang="en">PATCH NOTES</div><h2>更新公告</h2>
-<details open><summary><span>V10</span>燼月王座選服畫面更新</summary><p>選服頁換上赤月王城，連線狀態、重新整理和「開始遊戲」都在同一頁。需要協助時，按「聯絡客服」就能找到管理員信箱。</p><p>已有遊戲的玩家請先關閉遊戲和登入器，再開啟主資料夾的 <code>燼月王座.exe</code>。按「檢查更新」看到「更新 10」即可，無須重新下載完整玩家包。</p></details>
+<details open><summary><span>V12</span>完整玩家包改用單一入口</summary><p>下載後請先全部解壓縮，只要開啟 <code>燼月王座.exe</code>。以後每次開啟都會自動檢查更新，只下載有變更或需要修復的檔案。</p><p>這次也修正了登入畫面仍顯示舊名稱的問題。可正常更新的玩家不必重新下載完整包。</p><p>小型入口修復包已暫停提供。若看到兩個 EXE 或舊名稱，請先閱讀<a href="#download">下載前提醒</a>。</p></details>
+<details><summary><span>V10</span>燼月王座選服畫面更新</summary><p>選服頁換上赤月王城，連線狀態、重新整理和「開始遊戲」都在同一頁。需要協助時，按「聯絡客服」就能找到管理員信箱。</p></details>
 <details><summary><span>12/28</span>交易與地監樓梯修正</summary>
 <p><time datetime="2026-12-28">2026 年 12 月 28 日</time> 已套用至伺服器，無須另下載補丁。</p>
 <p>修正交易還沒完成就斷線時，物品或金幣可能少存的問題。另調整 140 條樓梯的落點。出口沒有安全位置時，角色會留在原地。</p>
@@ -594,7 +617,8 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <details><summary><span>V4</span>輔助與操作</summary><p>調整下拉選單、加速狀態判斷與技能重試，改善部分閃退問題。請先關閉遊戲，再從主資料夾啟動更新。</p></details>
 </section>
 <section id="help"><div class="kicker" lang="en">PLAYER SUPPORT</div><h2>常見問題</h2>
-<details><summary>第一次遊玩需要另外下載更新包嗎？</summary><p>不用。下載完整玩家包，解壓縮後從主資料夾啟動，程式會自動檢查更新。之後每次從同一個入口開始遊戲即可。</p></details>
+<details><summary>怎麼開啟自動喝水？按鍵沒反應怎麼辦？</summary><p>進入遊戲後點一下遊戲畫面，按 Home 開啟設定。請確認「喝水」已勾選要用的那一列，背包裡也有同名藥水。如果輔助暫停了，回到遊戲按 Insert 恢復。<a href="#helper">看設定範例</a></p></details>
+<details><summary>第一次遊玩需要另外下載更新包嗎？</summary><p>不用。完整玩家包已包含更新功能。每次開啟「燼月王座.exe」都會先檢查，版本相同且檔案完整時就會直接開啟登入器。</p></details>
 <details><summary>Google 雲端硬碟顯示「無法預覽」怎麼辦？</summary><p>先核對檔名「燼月王座－完整玩家包.zip」，大小約 9.55 GB。雲端硬碟若只提示無法預覽，請選「下載」。遇到安全警示請停止並向服主回報。</p></details>
 <details><summary>手機或 Mac 可以玩嗎？</summary><p>手機和 Mac 都可以瀏覽官網或聯絡管理員。遊戲需要 Windows 10 或 11，請將官網連結傳到 Windows 電腦，再下載完整玩家包。</p></details>
 <details><summary>為什麼連不上遊戲？</summary><p>請重新開啟「燼月王座.exe」，等自動更新完成後按下主按鈕，再選擇「燼月王座」。如果仍然連不上，請<a href="#contact">聯絡管理員</a>確認開放時間。</p><p>若登入畫面顯示帳密錯誤，請檢查輸入格式與大小寫。第一次登入時，帳號也可能已有人使用。</p></details>
@@ -644,7 +668,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
  });
  matchMedia('(max-width:900px)').addEventListener('change',()=>expand(false));
  function highlight(){
-  const hash=location.hash==='#report'?'#help':location.hash||'#home';
+  const hash=location.hash==='#report'?'#help':location.hash==='#helper'?'#guide':location.hash||'#home';
   if(location.hash==='#report')one('#report').open=true;
   for(const a of nav.querySelectorAll('a')){
    if(a.hash===hash)a.setAttribute('aria-current','location');
@@ -667,7 +691,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
  });
  copyEmail.hidden=false;
  const copy=one('.copy-site'), status=one('.share-status');
- const shareUrl=one('link[rel="canonical"]')?.href;
+ const shareUrl='https://is.gd/emberthrone';
  if(shareUrl && shareUrl.startsWith('https://')){
   copy.hidden=false;
   copy.addEventListener('click',async()=>{
